@@ -1,1 +1,1 @@
-Welcome to the qelectrotech-docs-ukrainian wiki!
+Документація для QElectroTech українською
